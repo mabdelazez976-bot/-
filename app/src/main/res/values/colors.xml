@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sakina_cream_bg">#FAF6EC</color>
+    <color name="sakina_emerald_primary">#0F5C4A</color>
+    <color name="sakina_gold_accent">#C9A24B</color>
+    <color name="sakina_dark_text">#1F2A27</color>
+    <color name="sakina_night_bg">#0E1716</color>
+    <color name="sakina_night_card">#172422</color>
+    <color name="sakina_night_primary">#4FB99F</color>
+    <color name="sakina_night_gold">#D9B765</color>
+    <color name="sakina_night_text">#EDE8DC</color>
+</resources>

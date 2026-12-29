@@ -1,0 +1,6 @@
+{
+  "name": "سكينة",
+  "description": "تطبيق إسلامي شامل للصلاة والقرآن الكريم والأذكار بواجهة عربية هادئة وتدعم الوضع النهاري والليلي والعمل دون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

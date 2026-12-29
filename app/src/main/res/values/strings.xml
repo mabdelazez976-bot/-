@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">سكينة</string>
+    <string name="app_tagline">رفيقك اليومي للقرآن والصلاة والأذكار</string>
+    <string name="widget_next_prayer_label">الصلاة القادمة - سكينة</string>
+    <string name="widget_next_prayer_desc">يعرض الصلاة القادمة وموعدها والتاريخ الهجري</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_prayer">الصلاة</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_adhkar">الأذكار</string>
+
+    <string name="search_hint">ابحث في القرآن والأذكار أو بموقفك (قلقان، مسافر...)</string>
+    <string name="next_prayer">الصلاة القادمة</string>
+    <string name="remaining_time">متبقي</string>
+    <string name="continue_wird">متابعة الورد اليومي</string>
+    <string name="daily_hadith_title">حديث اليوم</string>
+    <string name="daily_dua_title">دعاء اليوم</string>
+    <string name="sections_title">الأقسام</string>
+    <string name="fatwa_notice_title">اسأل جهة إفتاء رسمية</string>
+    <string name="fatwa_notice_desc">لا يُصدر التطبيق فتاوى شرعية. للاستفسار يُرجى الرجوع إلى دور الإفتاء الرسمية المعتمدة.</string>
+</resources>
